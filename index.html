@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Éclat Gastronomique | Fine Dining Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#">L'ÉCLAT</a>
+            </div>
+            <nav class="nav-links">
+                <a href="#hero" class="active">Home</a>
+                <a href="#about">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#reservation">Reservation</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h4 class="reveal">Welcome to</h4>
+                <h1 class="reveal">L'Éclat Gastronomique</h1>
+                <p class="reveal">An orchestration of flavors, elegance, and timeless culinary artistry.</p>
+                <div class="hero-btns reveal">
+                    <a href="#reservation" class="btn btn-primary">Reserve a Table</a>
+                    <a href="#menu" class="btn btn-secondary">Explore Menu</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span></span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container grid">
+                <div class="about-image animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=800" alt="Chef preparing dish">
+                </div>
+                <div class="about-text animate-on-scroll">
+                    <h2 class="section-title">A Heritage of Excellence</h2>
+                    <p>Founded on the principles of seasonal purity and refined technique, L'Éclat Gastronomique brings the soul of modern gastronomy to your table. Our journey began in the heart of the countryside, inspired by the raw beauty of nature and the pursuit of culinary perfection.</p>
+                    <p>Every dish tells a story of local craftsmanship and global inspiration, curated by Chef Marcelle Dubois and her award-winning team.</p>
+                    <a href="#" class="btn-text">Read More About Our Story &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Signature Menu Section -->
+        <section id="menu" class="menu">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">The Seasonal Menu</h2>
+                    <p>Savor the finest selection of ingredients, meticulously crafted into edible art.</p>
+                </div>
+
+                <div class="menu-tabs">
+                    <button class="tab-btn active" data-category="starters">Starters</button>
+                    <button class="tab-btn" data-category="mains">Main Courses</button>
+                    <button class="tab-btn" data-category="desserts">Desserts</button>
+                    <button class="tab-btn" data-category="drinks">Drinks</button>
+                </div>
+
+                <div class="menu-grid" id="menu-items">
+                    <!-- Starters (Active by default) -->
+                    <div class="menu-item active" data-category="starters">
+                        <div class="menu-item-info">
+                            <h3>Truffle Infused Carpaccio</h3>
+                            <p>Thinly sliced wagyu beef, black truffle shavings, aged parmesan, and micro-greens.</p>
+                        </div>
+                        <span class="price">$28</span>
+                    </div>
+                    <div class="menu-item active" data-category="starters">
+                        <div class="menu-item-info">
+                            <h3>Seared Scallops</h3>
+                            <p>Hokkaido scallops with pea purée, pancetta crisp, and lemon herb butter.</p>
+                        </div>
+                        <span class="price">$32</span>
+                    </div>
+                    <!-- Main Courses -->
+                    <div class="menu-item" data-category="mains" style="display: none;">
+                        <div class="menu-item-info">
+                            <h3>Herb-Crusted Rack of Lamb</h3>
+                            <p>Sustainably sourced lamb, roasted root vegetables, and red wine reduction.</p>
+                        </div>
+                        <span class="price">$54</span>
+                    </div>
+                    <div class="menu-item" data-category="mains" style="display: none;">
+                        <div class="menu-item-info">
+                            <h3>Miso Glazed Black Cod</h3>
+                            <p>Wild-caught cod, bok choy, ginger-soy emulsion, and sesame crisp.</p>
+                        </div>
+                        <span class="price">$48</span>
+                    </div>
+                    <!-- Desserts -->
+                    <div class="menu-item" data-category="desserts" style="display: none;">
+                        <div class="menu-item-info">
+                            <h3>Deconstructed Valrhona Tart</h3>
+                            <p>70% dark chocolate, gold leaf, sea salt caramel, and hazelnut praline.</p>
+                        </div>
+                        <span class="price">$18</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation Section -->
+        <section id="reservation" class="reservation">
+            <div class="container reservation-wrapper animate-on-scroll">
+                <div class="reservation-content">
+                    <h2 class="section-title">Reserve Your Table</h2>
+                    <p>Join us for an unforgettable evening. We recommend booking at least 48 hours in advance for weekend dining.</p>
+                    
+                    <form id="booking-form" class="reservation-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="email@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Date</label>
+                                <input type="date" id="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Time</label>
+                                <select id="time" required>
+                                    <option value="" disabled selected>Select time</option>
+                                    <option>18:00</option>
+                                    <option>19:00</option>
+                                    <option>20:00</option>
+                                    <option>21:00</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Guests</label>
+                                <input type="number" id="guests" min="1" max="10" value="2" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Confirm Reservation</button>
+                    </form>
+                    <div id="form-feedback" class="form-feedback hidden">
+                        <p>Thank you! Your reservation request has been received. We will contact you shortly.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container grid">
+                <div class="contact-info animate-on-scroll">
+                    <h2 class="section-title">Find Us</h2>
+                    <div class="info-item">
+                        <h4>Address</h4>
+                        <p>128 Rue du Luxe, 75008 Paris, France</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Contact</h4>
+                        <p>+33 1 23 45 67 89<br>contact@leclat-gastro.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Hours</h4>
+                        <p>Tue - Sat: 18:00 - 23:30<br>Sun - Mon: Closed</p>
+                    </div>
+                </div>
+                <div class="contact-map animate-on-scroll">
+<iframe
+  src="https://www.google.com/maps?q=221B+Baker+Street+London&output=embed"
+  width="100%"
+  height="400"
+  style="border:0; border-radius:16px;"
+  allowfullscreen=""
+  loading="lazy">
+</iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>L'ÉCLAT</h3>
+                <p>Redefining fine dining through elegance and innovation.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#about">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#reservation">Book Now</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#">IG</a>
+                    <a href="#">FB</a>
+                    <a href="#">TW</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 L'Éclat Gastronomique. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
